@@ -1,0 +1,54 @@
+.payee-autocomplete {
+  position: relative;
+  width: 100%;
+}
+
+.payee-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  z-index: 50;
+  max-height: 240px;
+  overflow-y: auto;
+  animation: slideUp var(--transition-fast) ease-out;
+}
+
+.payee-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+  padding: 10px 14px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--transition-fast);
+}
+
+.payee-option:hover {
+  background: var(--bg-surface);
+}
+
+.payee-option-add {
+  color: var(--accent-primary);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.payee-option-icon {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.payee-option-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

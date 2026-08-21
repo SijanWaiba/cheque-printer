@@ -1,0 +1,59 @@
+.calibration-screen {
+  max-width: 800px;
+}
+
+.calibration-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.calibration-template-label {
+  font-size: 0.875rem;
+  color: var(--text-primary);
+}
+
+.calibration-dimensions {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.calibration-actions {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.calibration-tips {
+  margin-top: var(--space-lg);
+}
+
+.calibration-tips h3 {
+  font-size: 0.875rem;
+  margin-bottom: var(--space-sm);
+}
+
+.calibration-tips ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.calibration-tips li {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  padding-left: var(--space-md);
+  position: relative;
+}
+
+.calibration-tips li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--accent-primary);
+}

@@ -1,0 +1,63 @@
+.bs-date-input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.bs-date-boxes {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.bs-date-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.bs-date-box {
+  width: 48px;
+  height: 42px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  padding: 0;
+}
+
+.bs-date-box-year {
+  width: 64px;
+}
+
+.bs-date-box:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.bs-date-sep {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  font-weight: 300;
+  margin-bottom: 16px; /* Align with boxes, above labels */
+}
+
+.bs-date-label {
+  font-size: 0.625rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.bs-date-error {
+  font-size: 0.75rem;
+  color: var(--accent-danger);
+  margin-top: 2px;
+}
